@@ -1,0 +1,36 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-23 14:14:02,241 [    INFO] Validating 6 files
+2026-12-23 14:14:11,118 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:14:11,125 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:14:11,344 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:14:11,419 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:14:11,822 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:14:11,831 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:14:11,888 [    INFO] [1/6] sub-jRGECO1a-22/sub-jRGECO1a-22_ses-1mpi-spont-03_ophys.nwb: 1 issue
+2026-12-23 14:14:11,889 [    INFO] [2/6] sub-jRGECO1a-308/sub-jRGECO1a-308_ses-4mpi-200um-DG-01_ophys.nwb: 1 issue
+2026-12-23 14:14:12,065 [    INFO] [3/6] sub-jRGECO1a-322/sub-jRGECO1a-322_ses-1mpi-DG-01_ophys.nwb: 1 issue
+2026-12-23 14:14:12,217 [    INFO] [4/6] sub-jRGECO1a-627/sub-jRGECO1a-627_ses-5mpi-DG-03_ophys.nwb: 1 issue
+2026-12-23 14:14:12,529 [    INFO] [5/6] sub-jRGECO1a-312/sub-jRGECO1a-312_ses-2mpi-DG-02_ophys.nwb: 1 issue
+2026-12-23 14:14:12,548 [    INFO] [6/6] sub-jRGECO1a-312/sub-jRGECO1a-312_ses-1mpi-DG-02_ophys.nwb: 1 issue
+2026-12-23 14:14:13,634 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 12
+By severity:
+  WARNING: 6
+  INFO: 6
+By validator:
+  dandi: 6
+  nwbinspector: 6
+By standard:
+  DANDI-LAYOUT: 6
+  N/A: 6
+2026-12-23 14:14:13,634 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.13.59Z-3883.log
+2026-12-23 14:14:14,577 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.14.14Z-6657.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
